@@ -37,7 +37,6 @@ class ForegroundRenderer (context: Context) {
             null
         )
 
-
         scale = canvas.height.toFloat() / sky2.height
         scaledWidth = (sky2.width * scale).toInt()
         x = (calculateOffset(scaledWidth, canvas,sceneState) * 1.15).toInt()

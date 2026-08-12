@@ -6,17 +6,15 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.util.Log
 import com.marat.livewallpaper.scene.SceneState
+import com.marat.livewallpaper.scene.Scene
 
 
-class SimpleSceneRenderer(context: Context) : SceneRenderer  {
+class SimpleSceneRenderer(val scene: Scene) : SceneRenderer  {
 
-    private val backRenderer = BackgroundRenderer(context)
-    private val foreRenderer = ForegroundRenderer(context)
     override fun render(canvas: Canvas, sceneState: SceneState) {
-
-        backRenderer.render(canvas,sceneState)
-        foreRenderer.render(canvas,sceneState)
-        Log.d("Проверка вызова ", "ВЫзов")
+        scene.layers.forEach {
+            it.render(canvas,sceneState)
+        }
 
     }
 

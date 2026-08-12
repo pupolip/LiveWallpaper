@@ -32,7 +32,6 @@ class WallpaperSetActivity : ComponentActivity() {
                 ) {
                     layer.parallax = progress / 100f
                     SceneRepository.saveLayer(this@WallpaperSetActivity, layer)
-
                 }
 
                 override fun onStartTrackingTouch(seekBar: SeekBar) {

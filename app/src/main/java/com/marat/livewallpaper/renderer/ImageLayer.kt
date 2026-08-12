@@ -9,6 +9,7 @@ import android.graphics.Rect
 import android.net.Uri
 import android.util.Log
 import androidx.core.graphics.createBitmap
+import com.marat.livewallpaper.R
 import com.marat.livewallpaper.scene.SceneState
 import java.util.UUID
 
@@ -29,7 +30,7 @@ class ImageLayer(
 
     private val dstRect = Rect()
 
-    val bitmap: Bitmap
+    var bitmap: Bitmap
 
     init {
         val decodedBitmap = context.contentResolver.openInputStream(uri).use {
@@ -42,7 +43,11 @@ class ImageLayer(
         if (bitmap !== decodedBitmap) {
             decodedBitmap.recycle()
         }
-
+//        bitmap =
+//    BitmapFactory.decodeResource(
+//        context.resources,
+//        R.drawable.backtower
+//    )
         bitmap.prepareToDraw()
     }
 

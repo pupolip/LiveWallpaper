@@ -1,15 +1,36 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# === Сборка и Gradle ===
+.gradle/
+build/
+*/build/
+out/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# === Локальные конфиги и секреты ===
 local.properties
+*.jks
+*.keystore
+*.p12
+*.bks
+
+# === IDE: Android Studio / IntelliJ ===
+.idea/
+*.iml
+*.iws
+*.ipr
+.externalNativeBuild/
+.cxx/
+captures/
+.navigation/
+*.hprof
+
+# === Временные и системные файлы ===
+*.log
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
